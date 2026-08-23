@@ -1,0 +1,297 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat&family=Roboto:wght@400;900&family=Staatliches&display=swap');
+
+:root {
+    --dark: #1D2226;
+    --gray: #A0A0A0;
+    --white: #fff;
+    --orange: #FBA76F;
+    --neonOrange: #ffa500;
+    --black: #16181D;
+
+    --montserrat: 'Montserrat', sans-serif;
+    --roboto: 'Roboto', sans-serif;
+    --staatliches: 'Staatliches', cursive;
+
+}
+
+/* Background Image */
+.pfBGImage {
+    background-image: url(../img/portfolio_background.png);
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+.img-fluid {
+    margin: 0;
+  }
+
+.wrapper {
+    display: inline-flex;
+}
+
+.text-center {
+    text-align: center !important;
+  }
+
+p {
+    margin-top: 0;
+    margin-bottom: 1rem; 
+    text-align: justify;
+    text-justify: inter-word;
+}
+  
+
+/* S1 - MAIN SECTION*/
+
+
+.text-title1 {
+    font: 48px var(--staatliches);
+    color: var(--orange);
+    letter-spacing: 5px;
+}
+
+.site-title h3::after{
+    content: " ";
+    height: 2px;
+    width: 16vw;
+    background: var(--white);
+    display: inline-block;
+    margin-left: 1%;
+    transform: translateY(-10px);
+}
+
+.text-title2 {
+    font: 72px var(--staatliches);
+    color: var(--white);
+    letter-spacing: 5px;
+    
+}
+.profile-name {
+    font: 72px var(--staatliches);
+    color: var(--orange);
+    padding-left: 2%;
+}
+
+
+/* GLOWING BRACKET ANIMATION */
+.bracket {
+    font-weight: 500;
+    overflow: hidden;
+}
+
+.bracket::before {
+    content: '[';
+    left: 0;
+}
+.bracket::after {
+    content: ']';
+    right:0;
+}
+
+.bracket::after, .bracket::before {
+    color: var(--neonOrange);
+    -webkit-animation-name: opacity;
+    -webkit-animation-duration: 2s;
+    -webkit-animation-iteration-count: infinite;
+    animation-name: opacity;
+    animation-duration: 2s;
+    animation-iteration-count: infinite;
+}
+
+
+@-webkit-keyframes opacity {
+    0%, 100% {
+      opacity: 0;
+   }
+    50% {
+      opacity: 1;
+   }
+  }
+  @-o-keyframes opacity {
+    0%, 100% {
+      opacity: 0;
+   }
+    50% {
+      opacity: 1;
+   }
+  }
+  @-moz-keyframes opacity {
+    0%, 100% {
+      opacity: 0;
+   }
+    50% {
+      opacity: 1;
+   }
+  }
+  @keyframes opacity {
+    0%, 100% {
+      opacity: 0;
+   }
+    50% {
+      opacity: 1;
+   }
+  }
+
+
+  /* JOBS ANIMATION*/
+.jobs {
+    font: 36px var(--staatliches);
+    color: var(--gray);
+}
+
+
+/* S2 - ABOUT SECTION */
+.about-section h2 {
+    font: 48px var(--staatliches);
+    letter-spacing: 5px; 
+}
+
+.about-section .fullname {
+    color: var(--orange);
+}
+.wrap {
+    padding:0;
+    margin-top:40px;
+}
+.wrap .about-desc {
+    position: relative;
+}
+
+.wrap .about-desc .bold-text {
+    position: absolute;
+    top: -80px;
+    right: 0;
+    bottom: 0;
+    font-weight: 700 !important;
+    color: rgba(255, 255, 255, 0.08);
+    text-transform: uppercase; 
+    font: 3em var(--staatliches);
+    letter-spacing: 12px;
+}
+
+.about-text-white {
+    font: 16px var(--montserrat);
+    color: var(--white);
+    padding-top: 3rem;
+}
+
+
+
+.about-check-profile
+{
+    font: 24px var(--montserrat);
+    color: var(--orange);
+}
+
+.p-3{
+    padding: 3rem !important;
+}
+.mb-5 {
+    margin-bottom: 3rem !important;
+  }
+
+ .mt-4, .my-4 {
+    margin-top: 1.5rem !important;
+  }
+
+.social-list {
+    font: 16px var(--montserrat);
+}
+
+
+.social-list .list-unstyled {
+    padding-left: 0;
+    list-style: none;
+}
+
+ul {
+    margin: 0;
+    padding: 0;
+    display: flex;
+    position: absolute;
+
+}
+
+.social-list li {
+    margin:1rem;
+    list-style: none;
+}
+
+.icon{
+    display: inline-block;
+}
+.icon-fa {
+    padding: 12px;
+    width: 72px;
+    height: 72px;
+    text-decoration: none;
+    border-radius: 50%;
+    background:#1A1A1A;
+    color: var(--neonOrange);
+}
+.icon-fa:hover {
+    box-shadow: 0 0 15px var(--neonOrange);
+    transition: all 0.25s ease;
+}
+
+
+/* S3 WORK EXPERIENCE */
+.work-exp-title {
+    padding: 3% 4%;
+  }
+
+.work-exp span {
+    text-transform: uppercase;
+    font: 32px var(--montserrat);
+    color: var(--gray);
+    letter-spacing: 5px;
+  }
+
+  .services {
+    position: relative;
+    border: 1px solid;
+    border-color: var(--gray);
+    cursor: pointer;
+    width: 300px; 
+    display: inline-block;
+    height: 280px;
+  }
+
+  .zoomIn {
+    transition: transform 1s;
+  }
+
+  .zoomIn:hover {
+    transform:scale(1.1);
+    border-color: var(--neonOrange);
+    box-shadow: 0px 0px 10px 0px var(--neonOrange);
+  }
+
+  .work-exp i {
+    color: var(--neonOrange);
+    padding: 5px 0 0 5px;
+    font-size: 0.625em;
+  }
+
+  .work-exp h5 {
+    color: var(--white);
+    font-weight: 700;
+  }
+
+  .work-exp p {
+    color: var(--gray);
+    font: 18px var(--montserrat);
+    padding: 20px;
+    text-align: center;
+  }
+
+
+
+  /* feature projects*/
+  .projects {
+    font: 48px var(--staatliches);
+    letter-spacing: 5px; 
+  }
+
+  .projects .prj {
+    color: var(--orange);
+  }
