@@ -309,80 +309,168 @@ ul {
     to { visibility: hidden; }
 }
 
-/* Work experience cards */
-.work-exp-grid {
-    padding-bottom: 3rem;
+/* Clickable work experience tiles and detail modal */
+.work-exp-container {
+    max-width: 1120px;
 }
 
-.work-exp-card {
+.work-exp-title {
+    padding: 2.5rem 1rem 1.25rem;
+}
+
+.work-exp-subtitle {
+    color: var(--gray);
+    font: 13px var(--montserrat);
+    text-align: center;
+    margin: 10px 0 0;
+}
+
+.work-exp-grid {
+    padding: 0 0 1.5rem;
+}
+
+.experience-tile {
     width: 100%;
+    min-height: 178px;
     height: 100%;
-    min-height: 320px;
-    padding: 22px 24px;
-    cursor: default;
+    padding: 18px;
     display: flex;
     flex-direction: column;
+    align-items: flex-start;
     text-align: left;
-    background: rgba(22, 24, 29, 0.72);
+    color: var(--white);
+    background: rgba(22, 24, 29, 0.88);
+    border: 1px solid var(--gray);
+    border-radius: 4px;
+    cursor: pointer;
+    transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
 }
 
-.work-exp-card > i {
-    font-size: 1.5rem;
-    padding: 0 0 14px;
+.experience-tile:hover,
+.experience-tile:focus-visible {
+    transform: translateY(-4px);
+    border-color: var(--neonOrange);
+    box-shadow: 0 0 12px rgba(255, 165, 0, 0.3);
+    outline: none;
 }
 
-.work-exp-card .exp-body {
-    margin-bottom: 14px;
+.experience-tile > i {
+    color: var(--neonOrange);
+    font-size: 1.35rem;
+    margin-bottom: 10px;
 }
 
-.work-exp-card h5 {
-    font: 700 18px var(--montserrat);
-    line-height: 1.4;
-    margin-bottom: 8px;
+.experience-tile .tile-role {
+    font: 700 15px/1.35 var(--montserrat);
+    color: var(--white);
+    margin-bottom: 6px;
 }
 
-.work-exp-card h6 {
+.experience-tile .tile-company {
     color: var(--orange);
-    font: 14px var(--montserrat);
-    line-height: 1.5;
-    margin-bottom: 5px;
+    font: 12px/1.4 var(--montserrat);
+    margin-bottom: 4px;
 }
 
-.work-exp-card small {
+.experience-tile .tile-period {
+    color: var(--gray);
+    font: 11px/1.4 var(--montserrat);
+}
+
+.experience-tile .tile-action {
+    margin-top: auto;
+    padding-top: 12px;
+    color: var(--neonOrange);
+    font: 700 11px var(--montserrat);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.experience-tile .tile-action i {
+    color: inherit;
+    font-size: 10px;
+    padding: 0 0 0 4px;
+}
+
+.experience-modal .modal-content {
+    color: var(--white);
+    background: #1D2226;
+    border: 1px solid var(--neonOrange);
+    border-radius: 6px;
+}
+
+.experience-modal .modal-header {
+    border-bottom: 1px solid rgba(255,255,255,0.15);
+    padding: 22px 26px;
+}
+
+.experience-modal .modal-title {
+    color: var(--orange);
+    font: 700 21px/1.35 var(--montserrat);
+}
+
+.experience-modal .modal-company {
+    color: var(--white);
+    font: 14px/1.5 var(--montserrat);
+    margin-top: 7px;
+}
+
+.experience-modal .modal-period {
     color: var(--gray);
     font: 12px var(--montserrat);
+    margin-top: 4px;
 }
 
-.work-exp-card .experience-details {
-    position: static;
+.experience-modal .modal-body {
+    padding: 24px 28px;
+}
+
+.experience-modal .modal-body h6 {
+    color: var(--neonOrange);
+    font: 700 13px var(--montserrat);
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    margin-bottom: 16px;
+}
+
+.experience-modal .modal-experience-list {
     display: block;
-    padding-left: 18px;
+    position: static;
+    padding-left: 20px;
     margin: 0;
-    color: var(--gray);
-    font: 14px/1.65 var(--montserrat);
+    color: #dedede;
+    font: 14px/1.7 var(--montserrat);
 }
 
-.work-exp-card .experience-details li {
-    margin: 0 0 8px;
+.experience-modal .modal-experience-list li {
     list-style: disc;
+    margin-bottom: 10px;
 }
 
-.work-exp-card:hover {
-    transform: translateY(-4px);
+.experience-close-btn {
+    color: var(--dark);
+    background: var(--orange);
+    border: 0;
+    font: 700 12px var(--montserrat);
+    padding: 9px 20px;
+}
+
+.experience-close-btn:hover {
+    color: var(--dark);
+    background: var(--neonOrange);
 }
 
 @media (max-width: 767px) {
     .work-exp-title {
-        padding: 2rem 1rem;
+        padding: 1.5rem 1rem 1rem;
     }
 
     .work-exp span {
-        font-size: 24px;
-        letter-spacing: 3px;
+        font-size: 23px;
+        letter-spacing: 2px;
     }
 
-    .work-exp-card {
-        min-height: 0;
+    .experience-tile {
+        min-height: 150px;
     }
 }
-
