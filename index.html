@@ -77,94 +77,58 @@
         </div>
       </section>
       <section class="s3 work-exp">
-        <div class="container">
+        <div class="container work-exp-container">
             <div class="row">
                 <div class="col-lg-12 text-center work-exp-title">
                     <span>MY WORK EXPERIENCES</span>
+                    <p class="work-exp-subtitle">Select a role to explore my responsibilities and experience.</p>
                 </div>
             </div>
-            <div class="row g-4 work-exp-grid">
-                <div class="col-lg-6 col-md-6 col-sm-12">
-                    <div class="services work-exp-card zoomIn">
+            <div class="row g-3 work-exp-grid">
+                <div class="col-lg-4 col-md-6 col-sm-12">
+                    <button type="button" class="experience-tile" data-bs-toggle="modal" data-bs-target="#experienceModal" data-experience="analyst">
                         <i class="fa-solid fa-chart-line"></i>
-                        <div class="exp-body">
-                            <h5 class="text-uppercase">Virtual Assistant – Data Analyst</h5>
-                            <h6>Confidential Client | Remote</h6>
-                            <small>October 2025 – Present</small>
-                        </div>
-                        <ul class="experience-details">
-                            <li>Develop and optimize SQL queries and stored procedures for reporting and data analysis.</li>
-                            <li>Create and maintain SSRS reports for accurate, timely reporting.</li>
-                            <li>Build SSIS ETL pipelines to automate recurring reports and manual data workflows.</li>
-                            <li>Transform and validate data, troubleshoot reporting issues, and collaborate with remote stakeholders.</li>
-                            <li>Use Cursor AI to assist with coding, troubleshooting, and development efficiency.</li>
-                        </ul>
-                    </div>
+                        <span class="tile-role">Virtual Assistant – Data Analyst</span>
+                        <span class="tile-company">Confidential Client | Remote</span>
+                        <span class="tile-period">October 2025 – Present</span>
+                        <span class="tile-action">View details <i class="fa-solid fa-arrow-right"></i></span>
+                    </button>
                 </div>
-                <div class="col-lg-6 col-md-6 col-sm-12">
-                    <div class="services work-exp-card zoomIn">
+                <div class="col-lg-4 col-md-6 col-sm-12">
+                    <button type="button" class="experience-tile" data-bs-toggle="modal" data-bs-target="#experienceModal" data-experience="g128">
                         <i class="fa-solid fa-database"></i>
-                        <div class="exp-body">
-                            <h5 class="text-uppercase">SQL / ETL Developer</h5>
-                            <h6>G128, LLC | Chicago, IL – Remote</h6>
-                            <small>September 2023 – Present</small>
-                        </div>
-                        <ul class="experience-details">
-                            <li>Extract, transform, cleanse, validate, and load data from platforms including Shopify, Amazon, Etsy, Walmart, TikTok, OTC, Kohl’s, and Faire.</li>
-                            <li>Develop SQL scripts and transformation logic for data integration and migration.</li>
-                            <li>Create Power BI dashboards for sales and marketing analysis, performance monitoring, and business insights.</li>
-                            <li>Investigate data inconsistencies and resolve migration and integration issues.</li>
-                        </ul>
-                    </div>
+                        <span class="tile-role">SQL / ETL Developer</span>
+                        <span class="tile-company">G128, LLC | Chicago, IL – Remote</span>
+                        <span class="tile-period">September 2023 – Present</span>
+                        <span class="tile-action">View details <i class="fa-solid fa-arrow-right"></i></span>
+                    </button>
                 </div>
-                <div class="col-lg-6 col-md-6 col-sm-12">
-                    <div class="services work-exp-card zoomIn">
+                <div class="col-lg-4 col-md-6 col-sm-12">
+                    <button type="button" class="experience-tile" data-bs-toggle="modal" data-bs-target="#experienceModal" data-experience="takecare">
                         <i class="fa-solid fa-server"></i>
-                        <div class="exp-body">
-                            <h5 class="text-uppercase">Database Administrator, Web & Reports Developer</h5>
-                            <h6>TakeCare Asia Philippines / TakeCare Insurance Company, Inc.</h6>
-                            <small>September 2018 – Present | Hybrid</small>
-                        </div>
-                        <ul class="experience-details">
-                            <li>Administer Microsoft SQL Server databases, including access, security, availability, backups, and performance.</li>
-                            <li>Develop and maintain SSIS packages for data warehousing, integration, and reporting automation.</li>
-                            <li>Build and optimize SQL queries, stored procedures, views, and functions for healthcare operations.</li>
-                            <li>Design SSRS and Crystal Reports, including ad hoc and operational reporting.</li>
-                            <li>Analyze claims, eligibility, enrollment, and authorization data for business reporting.</li>
-                            <li>Develop and support member- and provider-facing web applications using ASP.NET Core / MVC and Entity Framework.</li>
-                        </ul>
-                    </div>
+                        <span class="tile-role">Database Administrator, Web & Reports Developer</span>
+                        <span class="tile-company">TakeCare Asia Philippines / TakeCare Insurance Company, Inc.</span>
+                        <span class="tile-period">September 2018 – Present | Hybrid</span>
+                        <span class="tile-action">View details <i class="fa-solid fa-arrow-right"></i></span>
+                    </button>
                 </div>
-                <div class="col-lg-6 col-md-6 col-sm-12">
-                    <div class="services work-exp-card zoomIn">
+                <div class="col-lg-4 col-md-6 col-sm-12">
+                    <button type="button" class="experience-tile" data-bs-toggle="modal" data-bs-target="#experienceModal" data-experience="alaska">
                         <i class="fa-solid fa-file-excel"></i>
-                        <div class="exp-body">
-                            <h5 class="text-uppercase">SQL / Reporting Specialist</h5>
-                            <h6>Key Solutions Management of Alaska | Remote</h6>
-                            <small>February 2023 – September 2023</small>
-                        </div>
-                        <ul class="experience-details">
-                            <li>Designed and implemented SSRS reports based on business reporting requirements.</li>
-                            <li>Optimized Excel reports and VBA-based reporting processes to improve efficiency.</li>
-                        </ul>
-                    </div>
+                        <span class="tile-role">SQL / Reporting Specialist</span>
+                        <span class="tile-company">Key Solutions Management of Alaska | Remote</span>
+                        <span class="tile-period">February 2023 – September 2023</span>
+                        <span class="tile-action">View details <i class="fa-solid fa-arrow-right"></i></span>
+                    </button>
                 </div>
-                <div class="col-lg-6 col-md-6 col-sm-12">
-                    <div class="services work-exp-card zoomIn">
+                <div class="col-lg-4 col-md-6 col-sm-12">
+                    <button type="button" class="experience-tile" data-bs-toggle="modal" data-bs-target="#experienceModal" data-experience="ctsi">
                         <i class="fa-solid fa-code"></i>
-                        <div class="exp-body">
-                            <h5 class="text-uppercase">Software Engineer III</h5>
-                            <h6>CTSI Logistics, Inc. | Manila, Philippines</h6>
-                            <small>August 2011 – August 2018</small>
-                        </div>
-                        <ul class="experience-details">
-                            <li>Developed and maintained SSRS reports and Crystal Reports for HEDIS and business reporting.</li>
-                            <li>Designed SQL stored procedures, queries, views, and functions supporting reporting solutions.</li>
-                            <li>Analyzed data models, relationships, and dependencies to improve reporting logic and database performance.</li>
-                            <li>Optimized SQL scripts and report execution for reliability and performance.</li>
-                            <li>Led SSRS developers, providing technical direction and coordinating report delivery.</li>
-                        </ul>
-                    </div>
+                        <span class="tile-role">Software Engineer III</span>
+                        <span class="tile-company">CTSI Logistics, Inc. | Manila, Philippines</span>
+                        <span class="tile-period">August 2011 – August 2018</span>
+                        <span class="tile-action">View details <i class="fa-solid fa-arrow-right"></i></span>
+                    </button>
                 </div>
             </div>
         </div>
@@ -179,9 +143,33 @@
       
     </div>
 
+
+      <div class="modal fade experience-modal" id="experienceModal" tabindex="-1" aria-labelledby="experienceModalTitle" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered modal-lg modal-dialog-scrollable">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <div>
+                        <h5 class="modal-title" id="experienceModalTitle">Work Experience</h5>
+                        <div class="modal-company" id="experienceModalCompany"></div>
+                        <div class="modal-period" id="experienceModalPeriod"></div>
+                    </div>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <h6>Key Responsibilities</h6>
+                    <ul id="experienceModalDetails" class="modal-experience-list"></ul>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn experience-close-btn" data-bs-dismiss="modal">Close</button>
+                </div>
+            </div>
+        </div>
+      </div>
+
     <script src="https://code.jquery.com/jquery-3.6.0.min.js" integrity="sha256-/xUj+3OJU5yExlq6GSYGSHk7tPXikynS7ogEvDej/m4=" crossorigin="anonymous"></script>
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
     <script src="./js/text-animation.js?v=2"></script>
     <script src="./js/scrollable-page.js"></script>
+    <script src="./js/work-experience.js?v=1"></script>
   </body>
 </html>
