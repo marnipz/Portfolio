@@ -49,10 +49,13 @@ document.addEventListener("DOMContentLoaded", function () {
     // Keep the existing rotating job-title animation.
     if (window.jQuery) {
         const titles = [
-            "Database Administrator",
-            "Web Application Developer",
-            "Data Architect",
-            "Freelance"
+            "FREELANCER",
+            "WEB APPLICATION DEVELOPER",
+            "SQL DEVELOPER",
+            "DATA ANALYST",
+            "DATABASE ADMINISTRATOR",
+            "BUSINESS INTELLIGENCE DEVELOPER",
+            "SOFTWARE ENGINEER"
         ];
         let titleIndex = 0;
         const titleElement = window.jQuery("#jobs");
