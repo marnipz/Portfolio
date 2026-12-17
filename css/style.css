@@ -295,3 +295,16 @@ ul {
   .projects .prj {
     color: var(--orange);
   }
+
+/* Blinking cursor for the multilingual typewriter greeting */
+.typing-greeting::after {
+    content: "|";
+    display: inline-block;
+    margin-left: 5px;
+    color: var(--orange);
+    animation: greeting-cursor 0.8s steps(2, start) infinite;
+}
+
+@keyframes greeting-cursor {
+    to { visibility: hidden; }
+}
